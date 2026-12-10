@@ -9,5 +9,36 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-041049-F4FF-FourCopyConcentrationBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Does the upper bound in Eq. (8) hold for every direct universal conclusive protocol with a single product success branch, on every normalized pure two-qubit input?\n\nWrite the input coefficients as $(c_1,c_2,c_3,c_4)=(C_{00},C_{01},C_{10},C_{11})$ in the computational basis. Denote the jointly successful output coefficients by $M(C)=K_A C^{\\otimes 4}K_B^{\\mathsf{T}}$, with the four Alice indices grouped into rows and the four Bob indices grouped into columns of $C^{\\otimes 4}$. The success probability is\n\n$$p(C)=\\sum_{i,j=0}^1 |M(C)_{ij}|^2.$$\n\nThe conjectured inequality is\n\n$$\np(C)\\le 2|c_2^4c_3^4|+2|c_1^4c_4^4|\n-4\\operatorname{Re}\\!\\bigl[c_1^2c_4^2\\overline{c_2}^{\\,2}\\overline{c_3}^{\\,2}\\bigr].\n$$\n\nSection VIII asks for this bound for direct protocols using local operations and classical communication (LOCC) in general. Each pair of local contractions below gives such a protocol by local measurements and retaining the output when both parties succeed. A counterexample in this class therefore refutes the general conjecture.",
+          "title": "Orthey et al.’s four-copy entanglement concentration conjecture for a single product success branch",
+          "value": "The conjecture tests whether a bound attained by a protocol with an intermediate fixed Schmidt basis still controls direct processing of four copies."
+        },
+        "zh": {
+          "statement": "对于每个只有一个乘积成功分支的直接通用确证式协议，式 (8) 的上界是否对每个归一化的双量子比特纯态输入都成立？\n\n在计算基下，记输入的系数为 $(c_1,c_2,c_3,c_4)=(C_{00},C_{01},C_{10},C_{11})$。双方均成功时的未归一化输出系数矩阵为 $M(C)=K_A C^{\\otimes 4}K_B^{\\mathsf{T}}$。$C^{\\otimes 4}$ 的行指标汇集 Alice 的四个指标，列指标汇集 Bob 的四个指标。成功概率为\n\n$$p(C)=\\sum_{i,j=0}^1 |M(C)_{ij}|^2.$$\n\n猜想给出的不等式为\n\n$$\np(C)\\le 2|c_2^4c_3^4|+2|c_1^4c_4^4|\n-4\\operatorname{Re}\\!\\bigl[c_1^2c_4^2\\overline{c_2}^{\\,2}\\overline{c_3}^{\\,2}\\bigr].\n$$\n\n论文第 VIII 节将该上界猜想推广到一般的直接局域操作与经典通信（LOCC）协议。下面每一对局域收缩算子都可通过局域测量实现这样的协议，双方均报告成功时保留输出。因此，这一类协议中的反例足以否证原猜想。",
+          "title": "Orthey 等人的四份拷贝纠缠浓缩猜想（单一乘积成功分支）",
+          "value": "这个猜想检验经由固定 Schmidt 基的中间态时可达到的成功概率上界是否也适用于直接处理四份拷贝。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Alexandre C. Orthey Jr.",
+          "Aby Philip",
+          "Tulja Varun Kondra",
+          "Alexander Streltsov"
+        ],
+        "locator": "§VIII “Conclusion”, printed and PDF p. 6, right column, paragraph beginning “For future work, protocols that process four copies directly”.",
+        "path": "README.md",
+        "prior_credit": "Orthey, Philip, Kondra, and Streltsov derive Eq. (8) for concatenated two-qubit operations in Theorem 3 and conjecture the bound for direct processing in §VIII. TrureTuring’s FourCopyConcentrationRefutation.result gives a universal product success branch with probability 1/8 on a normalized input for which Eq. (8) is zero. The branch is realized by local measurements and classical communication, so it also refutes the authors’ general conjecture.",
+        "revision": "1b9359fa87d308d7df85e97cc2b0c952cb743d1e",
+        "sha256": "faa9f6df3918b3f41c9e81f2c2120b1a3d3f2c2b6ea11374fe45cd389496b0c1"
+      },
+      "state": "preparing",
+      "target_digest": "1e837ff9a62deccc91e8f8e0bd0c91ab884ca2b1353860a3590db294d638c4be"
+    }
+  }
 }
