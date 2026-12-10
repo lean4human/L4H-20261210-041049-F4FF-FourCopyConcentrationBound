@@ -1,0 +1,109 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The domain includes product vectors such as the computational ket 00. The zero array fails normalization.",
+      "clause": "normalized-pure-input",
+      "conclusion": "Normalization gives the pure-state input domain for universality and the pointwise inequality.",
+      "definitions": "The complex two by two array uses Alice’s bit as row and Bob’s bit as column in the computational basis.",
+      "dependencies": "Section IV, Eq. (1), gives the computational coefficients and squared-norm condition mapped to the Lean finite sums.",
+      "hypotheses": "The sum of the four squared moduli equals one. All four copies use the same coefficients.",
+      "nonvacuity": "The matrix with only its 00 entry equal to one has squared norm one and is in the domain.",
+      "quantifiers": "Each normalized coefficient array C is tested after the protocol operators are fixed. The universality premise ranges over the same domain.",
+      "scope_and_credit": "Orthey, Philip, Kondra, and Streltsov specify the arbitrary pure input family. The product branch keeps that entire family.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Semidefiniteness permits zero maps and permits eigenvalues of one in the adjoint product.",
+      "clause": "fixed-local-contractions",
+      "conclusion": "The local contractions can give the specified success outcomes of two local instruments on the four raw copies.",
+      "definitions": "Each map has two output rows for one qubit and sixteen input columns indexed by its four local bits.",
+      "dependencies": "Each local success operation extends to an instrument by adding a failure outcome from its positive complement. The parties communicate their outcomes.",
+      "hypotheses": "The local identity minus the adjoint product is positive semidefinite for each party.",
+      "nonvacuity": "The zero pair meets both contraction conditions. The pinned witness K also meets them and has positive success on C0.",
+      "quantifiers": "The two matrices are chosen before any input is quantified. Each party has its own contraction premise.",
+      "scope_and_credit": "The paper formulates a general direct LOCC conjecture. The contraction pair specifies the product success branch used by TrureTuring.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The finite coefficient formula allows zero entries and gives zero output whenever either local map vanishes.",
+      "clause": "four-copy-output",
+      "conclusion": "The formula gives the two by two unnormalized joint success amplitudes used in the universal and probability definitions.",
+      "definitions": "The tensor coefficients multiply one amplitude per copy. Bob contributes KB j b to the sum, which implements his ordinary transpose.",
+      "dependencies": "Section IV supplies the four-copy input. The grouped tensor and the coefficient action of the local maps give the frozen formula.",
+      "hypotheses": "The four copies are identical and the maps act on Alice’s and Bob’s grouped local indices of the original copies.",
+      "nonvacuity": "For every input and correctly sized operator pair the sum defines an amplitude at all four output positions.",
+      "quantifiers": "For each input and pair of local operators the double sum ranges over every pair of local four-bit input labels.",
+      "scope_and_credit": "The article defines four-copy concentration in the computational basis. The product action is the specialization used to test the conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero output satisfies the Bell expectation and trace equality and has zero success probability. A positive-success output normalizes to the Bell state.",
+      "clause": "bell-universality",
+      "conclusion": "The resulting rank-at-most-one output state is supported on the fixed Bell vector, as required by Definition 1.",
+      "definitions": "The two off-diagonal coefficients vanish and the diagonal amplitudes agree as complex numbers, giving a multiple of the plus Bell ket.",
+      "dependencies": "For one Kraus operator on a pure input the trace is the output squared norm and the Bell expectation is the squared Bell overlap.",
+      "hypotheses": "The pure input is normalized. The same product success branch acts on all such inputs without conditioning the maps on C.",
+      "nonvacuity": "The zero pair satisfies the predicate for every input. The pinned K_universal lemma supplies an admissible nonzero pair.",
+      "quantifiers": "Both zero conditions and the diagonal equality must hold for every normalized input under the same fixed pair of maps.",
+      "scope_and_credit": "The target Bell state is defined in §I and the universal conclusive condition in Definition 1 of §II. The entrywise form applies to one product branch.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero output gives zero probability. An output with a nonzero amplitude gives positive probability.",
+      "clause": "success-probability",
+      "conclusion": "The real result is the probability of joint success and forms the left side of the registered inequality.",
+      "definitions": "The sum takes squared complex moduli of all four unnormalized amplitudes and equals the trace of the output projector.",
+      "dependencies": "Section IV defines the success probability as the trace of the successful four-copy output. The Lean formula computes it on a vector branch.",
+      "hypotheses": "For probability interpretation the input has norm one and the maps both satisfy the local contraction hypotheses.",
+      "nonvacuity": "The zero maps give a well-defined probability and the fixed witness has positive probability one eighth at C0.",
+      "quantifiers": "The function evaluates a fixed branch at a selected input by summing over both binary output indices.",
+      "scope_and_credit": "The trace interpretation belongs to the article. The numerical counterexample comes from the pinned TrureTuring declaration.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero coefficients and a zero bound are permitted. The expression involves products and powers and has no division by input coefficients.",
+      "clause": "equation-eight",
+      "conclusion": "The value is the right-hand side of the non-strict upper bound on the joint success probability.",
+      "definitions": "Two times each modulus of the fourth-power products is followed by minus four times the real part, with conjugation on c2 and c3 and square powers on all four factors in the real part.",
+      "dependencies": "Theorem 3 states Eq. (8), Eq. (10) continues its derivation, and Appendix C explains its terms in squared amplitudes and phases.",
+      "hypotheses": "The order 00, 01, 10, 11 denotes c1, c2, c3, c4. The target applies the expression to normalized arrays.",
+      "nonvacuity": "The normalized computational ket 00 has a well-defined zero bound. The pinned maximally entangled counterexample also has zero bound.",
+      "quantifiers": "The right-hand side is a real function of the tested input C and is independent of the local maps.",
+      "scope_and_credit": "Theorem 3 derives the expression for concatenated two-qubit operations. Section VIII conjectures the same bound for direct processing.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Equality and zero probability are admissible. The domain includes both product and maximally entangled pure states.",
+      "clause": "positive-upper-bound",
+      "conclusion": "The registered claim is success ≤ B. The separate upstream result addresses the negation of this positive claim.",
+      "definitions": "The target compares the unnormalized joint success probability with the explicit real Eq. (8) expression using the same array C.",
+      "dependencies": "The scope follows from §VIII, the inequality from Theorem 3, and the success condition and domain from §§II and IV.",
+      "hypotheses": "Each party uses a fixed local contraction and the joint branch is universal on normalized pure states supplied in four identical copies.",
+      "nonvacuity": "The pinned K is admissible and gives success probability one eighth at normalized C0, whose right-hand side is zero.",
+      "quantifiers": "The target quantifies over all admissible fixed pairs of maps then every normalized input. Universality already ranges over all such inputs for the fixed maps.",
+      "scope_and_credit": "The authors pose the direct LOCC conjecture. TrureTuring refutes it within the locally contractive product success class.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A branch that always fails is well defined. A witness that exceeds Eq. (8) has a positive success probability at the selected input.",
+      "clause": "scope-of-refutation",
+      "conclusion": "One admissible product-branch violation suffices to contradict the original general upper-bound conjecture.",
+      "definitions": "The successful Kraus operator is the product of two local contractions on the original four copies, with classical comparison of the parties’ outcomes.",
+      "dependencies": "Subclass inclusion follows from local instruments and classical communication. The violation is the fixed upstream result.",
+      "hypotheses": "Local instrument completion supplies a valid LOCC implementation, and universality makes every jointly successful output the fixed Bell state.",
+      "nonvacuity": "The fixed Lean result gives a contractive universal branch and a normalized input with success one eighth and bound zero.",
+      "quantifiers": "The paper quantifies over direct LOCC protocols and the frozen claim over the single product success branch subclass. Both use every normalized pure input.",
+      "scope_and_credit": "The original conjecture is from §VIII and the concatenated theorem is from §VI. The product-branch counterexample is credited to TrureTuring.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "c08dcf8945f3bee1925dce091f101dda01cab671d78e5cd2c9fefa14fa9edbb0",
+  "repository": "lean4human/L4H-20261210-041049-F4FF-FourCopyConcentrationBound",
+  "reviewer_operation": "site-review-wnJTIPUU-SjIE1hzBNyel9Z9YVnoTmZ9dW3YWZpAKMo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The exact README excerpts cover four identical normalized pure inputs, the two fixed local contractions, their joint output from the grouped tensor coefficients, the universal Bell form including zero, the success trace, every term of Eq. (8), and the positive pointwise upper bound. All have corresponding fragments of the frozen target. Definition 1 and Eq. (1) fix the success condition and domain. Theorem 3 and §VIII establish the scope and credit for the bound and its conjectured extension. The disclosed product success branch is a direct LOCC subclass sufficient for testing the original conjecture by counterexample.",
+  "source_digest": "faa9f6df3918b3f41c9e81f2c2120b1a3d3f2c2b6ea11374fe45cd389496b0c1",
+  "target_id": "proposition"
+}
