@@ -24,6 +24,30 @@
           "value": "这个猜想检验经由固定 Schmidt 基的中间态时可达到的成功概率上界是否也适用于直接处理四份拷贝。"
         }
       },
+      "review": {
+        "boundary_cases": "Product states are included. The universal condition allows zero unnormalized output and the inequality includes equality.",
+        "correspondence": {
+          "conclusion": "For each admissible branch and normalized input the real success probability is at most the Eq. (8) expression.",
+          "correspondence": "The coefficient order, grouped four-copy tensor, ordinary Bob transpose, squared norm, and conjugation pattern of the real part agree with the frozen Lean definitions.",
+          "definitions": "Definition 1 gives the conclusive success condition. Section IV gives normalized pure inputs and trace probability. The frozen definitions represent one outcome by an unnormalized coefficient matrix.",
+          "hypotheses": "There are four identical normalized pure inputs. Each member of a fixed pair of local operators is a contraction, and their joint successful output has fixed Bell form universally.",
+          "reviewer": "site-review-wnJTIPUU-SjIE1hzBNyel9Z9YVnoTmZ9dW3YWZpAKMo",
+          "scope": "The paper conjectures the bound for general direct LOCC. The target discloses the subclass with one locally contractive product success branch. A violation in that subclass is a violation of the broader conjecture.",
+          "source_statement": "The fixed text is arXiv:2509.09423v2. The conjecture is in §VIII, p. 6, right column, and uses Eq. (8) from Theorem 3 in §VI, p. 3."
+        },
+        "dependencies": "The paper supplies the fixed Bell target in §I, the universal success condition in §II, the input and probability in §IV, Eq. (8) in §VI, and the conjecture in §VIII. The target imports Mathlib and the separate disproof cites the fixed TrureTuring declaration.",
+        "domains": "Inputs are all normalized complex two by two arrays. The two maps are complex two by sixteen arrays and the probability and bound take real values.",
+        "evidence": {
+          "audit_sha256": "cf6a3205778b47d6a2d1d03922abbe6710a87ef19b323b15d3647958a6d9b227",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c08dcf8945f3bee1925dce091f101dda01cab671d78e5cd2c9fefa14fa9edbb0"
+        },
+        "nonvacuity": "The computational ket 00 is a normalized input. The zero maps give an admissible branch and the fixed upstream witness gives another with positive success probability.",
+        "preparer": "site-publication-1b9359fa87d308d7df85e97cc2b0c952cb743d1e",
+        "reviewer": "site-review-wnJTIPUU-SjIE1hzBNyel9Z9YVnoTmZ9dW3YWZpAKMo",
+        "source_sha256": "faa9f6df3918b3f41c9e81f2c2120b1a3d3f2c2b6ea11374fe45cd389496b0c1",
+        "target_digest": "1e837ff9a62deccc91e8f8e0bd0c91ab884ca2b1353860a3590db294d638c4be"
+      },
       "source": {
         "authors": [
           "Alexandre C. Orthey Jr.",
@@ -37,7 +61,7 @@
         "revision": "1b9359fa87d308d7df85e97cc2b0c952cb743d1e",
         "sha256": "faa9f6df3918b3f41c9e81f2c2120b1a3d3f2c2b6ea11374fe45cd389496b0c1"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "1e837ff9a62deccc91e8f8e0bd0c91ab884ca2b1353860a3590db294d638c4be"
     }
   }
